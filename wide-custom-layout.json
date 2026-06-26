@@ -1,0 +1,29 @@
+[
+
+  {
+
+    "column": "Secondary"
+
+  },
+
+  {
+
+    "column": "Primary",
+
+    "configuration": {
+
+      "WidthPercentage": 38
+
+      }
+
+  },
+
+  {
+
+    "column": "Tertiary",
+
+    "configuration": "Horizontal"
+
+  }
+
+]
